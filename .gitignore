@@ -1,0 +1,38 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos: no se versionan (pueden pesar mucho y/o tener licencias propias,
+# como el dataset de Kaggle). Cada carpeta conserva un .gitkeep para que
+# la estructura exista en el repo aunque esté vacía.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Modelos entrenados: son artefactos binarios generados por train.py,
+# no código fuente. Se regeneran corriendo el pipeline.
+models/*
+!models/.gitkeep
+
+# Entornos / IDE
+.env
+.vscode/
+.idea/
+
+# OS
+.DS_Store
